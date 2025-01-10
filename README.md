@@ -30,3 +30,5 @@ Commits:
 1. 2022-07-11: Updated role with Nestlé-Purina.
 1. 2022-11-15: Added `LC` workshop at GATech.
 1. 2023-08-28: Updated NPPC roles.
+1. 2024-12-20: Updated workshops.
+1. 2025-01-10: Corrected workshop types
